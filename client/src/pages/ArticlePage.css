@@ -1,0 +1,49 @@
+.article-page {
+  padding: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.article-page header {
+  margin-bottom: 2rem;
+}
+
+.article-page h2 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.article-meta {
+  color: #777;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.article-content {
+  line-height: 1.6;
+}
+
+.article-content p {
+  margin-bottom: 1rem;
+}
+
+.article-actions {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.loading, .error {
+  text-align: center;
+  margin-top: 2rem;
+}
